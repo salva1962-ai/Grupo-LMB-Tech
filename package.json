@@ -1,0 +1,46 @@
+{
+  "name": "consultech-pro",
+  "version": "1.0.0",
+  "description": "Plataforma moderna para servicios de consultoría tecnológica",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently --names \"FRONTEND,BACKEND\" --prefix-colors \"cyan,magenta\" \"cd frontend && npm run dev\" \"cd backend && npm run dev\"",
+    "build": "npm run build:frontend && npm run build:backend",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "setup": "npm run install:all",
+    "start": "npm run dev",
+    "start:prod": "concurrently \"cd frontend && npm run preview\" \"cd backend && npm start\"",
+    "lint": "npm run lint:frontend && npm run lint:backend",
+    "lint:frontend": "cd frontend && npm run lint",
+    "lint:backend": "cd backend && npm run lint",
+    "test": "npm run test:frontend && npm run test:backend",
+    "test:frontend": "cd frontend && npm run test",
+    "test:backend": "cd backend && npm run test",
+    "clean": "rimraf node_modules frontend/node_modules backend/node_modules frontend/dist backend/dist",
+    "reset": "npm run clean && npm run setup"
+  },
+  "keywords": [
+    "consulting",
+    "technology",
+    "react",
+    "typescript",
+    "nodejs",
+    "express",
+    "fullstack",
+    "web-development",
+    "vite",
+    "modern-web"
+  ],
+  "author": "ConsulTech Pro Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "rimraf": "^5.0.5"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
