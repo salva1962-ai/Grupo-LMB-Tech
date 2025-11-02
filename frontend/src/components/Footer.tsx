@@ -29,7 +29,7 @@ const Footer = () => {
     { name: 'LinkedIn', href: '#', icon: '💼' },
     { name: 'Twitter', href: '#', icon: '🐦' },
     { name: 'Github', href: '#', icon: '🐙' },
-    { name: 'Email', href: 'mailto:contact@consultechpro.com', icon: '📧' },
+    { name: 'Email', href: 'mailto:contact@grupolmbtech.com', icon: '📧' },
   ]
 
   return (
@@ -40,10 +40,10 @@ const Footer = () => {
           {/* Company Info */}
           <div className="footer-section footer-brand">
             <div className="footer-logo">
-              <Link to="/" className="footer-logo-link">
-                <span className="footer-logo-text">ConsulTech</span>
-                <span className="footer-logo-accent">Pro</span>
-              </Link>
+            <Link to="/" className="footer-logo-link">
+              <span className="footer-logo-text">GrupoLMB</span>
+              <span className="footer-logo-accent">Tech</span>
+            </Link>
             </div>
             <p className="footer-description">
               Transformamos empresas a través de soluciones tecnológicas innovadoras 
@@ -121,7 +121,7 @@ const Footer = () => {
               </div>
               <div className="contact-item">
                 <span className="contact-icon">📧</span>
-                <span>contact@consultechpro.com</span>
+                <span>contact@grupolmbtech.com</span>
               </div>
             </div>
           </div>
@@ -131,7 +131,7 @@ const Footer = () => {
         <div className="footer-bottom">
           <div className="footer-bottom-content">
             <p className="copyright">
-              © {currentYear} ConsulTech Pro. Todos los derechos reservados.
+              © {currentYear} GrupoLMB Tech. Todos los derechos reservados.
             </p>
             <div className="footer-bottom-links">
               <Link to="/privacy" className="footer-bottom-link">

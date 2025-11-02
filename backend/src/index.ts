@@ -38,7 +38,7 @@ app.use('/api/services', servicesRoutes);
 app.get('/api/health', (req, res) => {
   res.status(200).json({
     status: 'OK',
-    message: 'ConsulTech Pro API is running',
+    message: 'GrupoLMB Tech API is running',
     timestamp: new Date().toISOString(),
     version: '1.0.0'
   });
@@ -63,7 +63,7 @@ app.use((err: any, req: express.Request, res: express.Response, next: express.Ne
 
 // Iniciar servidor
 app.listen(PORT, () => {
-  console.log(`🚀 ConsulTech Pro API running on port ${PORT}`);
+  console.log(`🚀 GrupoLMB Tech API running on port ${PORT}`);
   console.log(`📝 Environment: ${process.env.NODE_ENV || 'development'}`);
   console.log(`🌐 Frontend URL: ${process.env.FRONTEND_URL || 'http://localhost:3000'}`);
 });

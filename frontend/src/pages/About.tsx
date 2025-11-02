@@ -26,7 +26,7 @@ const About = () => {
     <div className="about-page">
       <section className="about-hero">
         <div className="about-container">
-          <h1>Sobre ConsulTech Pro</h1>
+          <h1>Sobre GrupoLMB Tech</h1>
           <p className="about-intro">
             Somos una empresa líder en consultoría tecnológica, comprometida con transformar 
             negocios a través de soluciones innovadoras y estratégicas.

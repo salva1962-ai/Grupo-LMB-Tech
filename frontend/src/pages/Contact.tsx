@@ -192,7 +192,7 @@ const Contact = () => {
                   <div className="contact-icon">📧</div>
                   <div>
                     <h3>Email</h3>
-                    <p>contact@consultechpro.com<br />info@consultechpro.com</p>
+                    <p>contact@grupolmbtech.com<br />info@grupolmbtech.com</p>
                   </div>
                 </div>
 
